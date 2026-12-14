@@ -1,6 +1,6 @@
 # Abdul Iqbal
 
-## Forward Deployed Engineer | Applied AI Engineer | AI Solutions Engineer
+## Forward Deployed Engineer | Applied AI Engineer
 
 Founder of [AI with Abdul](https://aiwithabdul.com) and a former Full Stack Software Engineer.
 
@@ -26,7 +26,7 @@ Earlier in my career, I worked as a Full Stack Software Engineer. That foundatio
 - **Model and platform integrations:** OpenAI API, Claude API, OpenRouter, and Gemini model integrations
 - **AI-assisted development:** Claude Code, OpenAI Codex, Cursor, reusable skills, repository-aware development, testing, and human-reviewed delivery
 - **Google Cloud Platform:** Compute Engine, App Engine, Pub/Sub, Google Kubernetes Engine (GKE), Cloud Run, IAM, cloud integration, deployment, and observability
-- **Enterprise AI and agents:** **Gemini Enterprise Agent Platform**, Agent Engine, governed agent patterns, enterprise knowledge connections, access boundaries, and human escalation
+- **Enterprise AI and agents:** **Gemini platform** (formerly Gemini Enterprise Agent Platform / Vertex AI), Agent Runtime, Agent Development Kit, governed agent patterns, enterprise knowledge connections, access boundaries, and human escalation
 - **Automation:** n8n, Zapier, REST APIs, webhooks, workflow orchestration, and AI automation
 - **Self-hosted agent setups:** Hermes Agent and OpenClaw installation, configuration, integrations, and managed AI employee setups
 - **Working understanding:** Node.js, AWS, and Microsoft Azure
@@ -74,14 +74,14 @@ Client source code and sensitive architecture remain private. I can discuss rele
 - Customer-facing engineering and rapid delivery for operational problems
 - Reliable AI applications with clear permissions, evaluation, and human escalation
 - Python services, APIs, data-processing workflows, and validation controls
-- Google Cloud and Gemini Enterprise Agent Platform production patterns
+- Google Cloud and Gemini platform production patterns
 - Full-stack applications and integrations that remain maintainable after launch
 
 ## Connect
 
 - **Portfolio and services:** [AIwithAbdul.com](https://aiwithabdul.com)
 - **LinkedIn:** [linkedin.com/in/abdul-iqbal-fde](https://www.linkedin.com/in/abdul-iqbal-fde/)
-- **Email:** [abdulb2c@gmail.com](mailto:abdulb2c@gmail.com)
+- **Email:** [abdul@aiwithabdul.com](mailto:abdul@aiwithabdul.com)
 - **Facebook:** [AI with Abdul](https://www.facebook.com/AbdulBuildsAI)
 - **Instagram:** [@abdulbuildsai](https://www.instagram.com/abdulbuildsai/)
 - **Threads:** [@abdulbuildsai](https://www.threads.com/@abdulbuildsai)
