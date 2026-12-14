@@ -1,12 +1,14 @@
-# Abdul B. Iqbal
+# Abdul Iqbal
 
-## Forward Deployed Engineer | Full Stack Software Engineer | Applied AI | Python / GCP
+## Forward Deployed Engineer | Applied AI Engineer | AI Solutions Engineer
 
-I turn ambiguous operational problems into secure, production-oriented software. I work directly with business leaders, product teams, engineers, and operational stakeholders from discovery and workflow analysis through architecture, hands-on development, integration, deployment, adoption, and production support.
+I turn ambiguous operational problems into secure, production-oriented AI and software systems. I work directly with business leaders, product teams, engineers, and operational stakeholders from discovery and workflow analysis through architecture, hands-on development, integration, deployment, adoption, and production support.
+
+Earlier in my career, I worked as a Full Stack Software Engineer. That foundation now supports my work as a Forward Deployed Engineer, Applied AI Engineer, and AI Solutions Engineer—connecting business requirements, AI capabilities, cloud infrastructure, integrations, and production software.
 
 **Based in:** Buffalo, New York, USA<br>
 **Work authorization:** U.S. Green Card holder — no sponsorship required<br>
-**Open to:** Forward Deployed Engineer, Full Stack Software Engineer, Applied AI Engineer, Product Engineer, and Solutions Engineer opportunities
+**Open to:** Forward Deployed Engineer, Applied AI Engineer, AI Solutions Engineer, Product Engineer, and Solutions Engineer opportunities
 
 ## What I Build
 
@@ -15,13 +17,18 @@ I turn ambiguous operational problems into secure, production-oriented software.
 - **Business-system integrations:** CRM, ERP, help desk, ticketing, messaging, webhooks, knowledge sources, and data-backed workflows
 - **End-to-end solutions:** requirements discovery, user journeys, data flows, architecture, implementation, testing, deployment, observability, and handoff
 
-## Engineering Toolkit
+## Current Engineering Toolkit
 
-- **Core strengths:** Python, Google Cloud Platform, Vertex AI-oriented solution patterns, REST APIs, SQL, data processing, and cloud integration
-- **AI engineering:** OpenAI API, LLM applications, RAG, agent and tool orchestration, prompt engineering, evaluation concepts, and human-in-the-loop controls
-- **Full stack:** JavaScript, TypeScript, React, Next.js, Node.js, PHP, Laravel, HTML, CSS, and responsive interfaces
-- **Data and systems:** PostgreSQL, MySQL, MongoDB, database design, authentication, webhooks, CRM/ERP integration, and workflow automation
-- **Delivery:** Git, GitHub, Docker, CI/CD concepts, testing, troubleshooting, production support, OpenAI Codex, and AI-assisted development
+- **Languages and application development:** Python, JavaScript, TypeScript, PHP, SQL, frontend development, React, Next.js, WordPress, Laravel, and CodeIgniter
+- **AI application engineering:** LangChain, RAG, vector databases, embeddings, structured outputs, tool use, agent orchestration, Agent SDKs, Google Agent Development Kit (ADK), evaluation setup, and human-in-the-loop controls
+- **Model and platform integrations:** OpenAI API, Claude API, OpenRouter, and Gemini model integrations
+- **AI-assisted development:** Claude Code, OpenAI Codex, Cursor, reusable skills, repository-aware development, testing, and human-reviewed delivery
+- **Google Cloud Platform:** Compute Engine, App Engine, Pub/Sub, Google Kubernetes Engine (GKE), Cloud Run, IAM, cloud integration, deployment, and observability
+- **Enterprise AI and agents:** **Gemini Enterprise Agent Platform**, Agent Engine, governed agent patterns, enterprise knowledge connections, access boundaries, and human escalation
+- **Automation:** n8n, Zapier, REST APIs, webhooks, workflow orchestration, and AI automation
+- **Self-hosted agent setups:** Hermes Agent and OpenClaw installation, configuration, integrations, and managed AI employee setups
+- **Working understanding:** Node.js, AWS, and Microsoft Azure
+- **Engineering delivery:** Git, GitHub, Docker, CI/CD concepts, testing, troubleshooting, production support, and technical handoff
 
 ## Selected Delivery Evidence
 
@@ -65,7 +72,7 @@ Client source code and sensitive architecture remain private. I can discuss rele
 - Customer-facing engineering and rapid delivery for operational problems
 - Reliable AI applications with clear permissions, evaluation, and human escalation
 - Python services, APIs, data-processing workflows, and validation controls
-- Google Cloud and Vertex AI-oriented production patterns
+- Google Cloud and Gemini Enterprise Agent Platform production patterns
 - Full-stack applications and integrations that remain maintainable after launch
 
 ## Connect
@@ -78,4 +85,5 @@ Client source code and sensitive architecture remain private. I can discuss rele
 - **Threads:** [@abdulbuildsai](https://www.threads.com/@abdulbuildsai)
 - **X:** [@AbdulBuildsAI](https://x.com/AbdulBuildsAI)
 - **YouTube:** [AI with Abdul](https://www.youtube.com/@AbdulBuildsAI)
+- **TikTok:** [@abdulbuildsai](https://www.tiktok.com/@abdulbuildsai)
 - **GitHub:** [@abdul-iqbal](https://github.com/abdul-iqbal)
