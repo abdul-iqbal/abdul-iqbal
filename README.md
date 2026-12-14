@@ -1,6 +1,6 @@
 # Abdul Iqbal
 
-## Forward Deployed Engineer | Applied AI Engineer
+## Forward Deployed Engineer | Applied AI Engineer | AI Solutions Engineer | Founder, AI with Abdul
 
 Founder of [AI with Abdul](https://aiwithabdul.com) and a former Full Stack Software Engineer.
 
