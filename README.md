@@ -45,6 +45,15 @@ I led architecture and hands-on delivery for a large production WordPress platfo
 - Live platform: [gcc-marketing.com](https://www.gcc-marketing.com)
 - Engineering overview: [gcc-marketing-enterprise-platform](https://github.com/abdul-iqbal/gcc-marketing-enterprise-platform)
 
+### Client Operations Copilot
+
+A working TypeScript MCP portfolio prototype using synthetic CRM, service-desk, and approved-knowledge data. Claude can investigate implementation delays, cite retrieved evidence, draft review-only customer communication, propose an engineering ticket, stop for exact human approval, create the synthetic ticket once, and expose the audit history. The repository also includes a reusable customer-request-triage Skill, nine policy tests, twelve deterministic evaluation contracts, Node 24/26 CI, an npm package, and an official MCP Registry listing.
+
+- Project: [client-operations-copilot](https://github.com/abdul-iqbal/client-operations-copilot)
+- Package: [client-operations-copilot on npm](https://www.npmjs.com/package/client-operations-copilot)
+
+This is explicitly a synthetic-data portfolio prototype, not a production client system.
+
 ### AutoLedger AI
 
 A runnable Python vertical slice for invoice validation, duplicate detection, account suggestions, explicit human approval, audited state transitions, and guarded mock ERP posting.
