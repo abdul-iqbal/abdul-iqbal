@@ -2,6 +2,8 @@
 
 ## Forward Deployed Engineer | Applied AI Engineer | AI Solutions Engineer
 
+Founder of [AI with Abdul](https://aiwithabdul.com) and a former Full Stack Software Engineer.
+
 I turn ambiguous operational problems into secure, production-oriented AI and software systems. I work directly with business leaders, product teams, engineers, and operational stakeholders from discovery and workflow analysis through architecture, hands-on development, integration, deployment, adoption, and production support.
 
 Earlier in my career, I worked as a Full Stack Software Engineer. That foundation now supports my work as a Forward Deployed Engineer, Applied AI Engineer, and AI Solutions Engineer—connecting business requirements, AI capabilities, cloud infrastructure, integrations, and production software.
@@ -20,7 +22,7 @@ Earlier in my career, I worked as a Full Stack Software Engineer. That foundatio
 ## Current Engineering Toolkit
 
 - **Languages and application development:** Python, JavaScript, TypeScript, PHP, SQL, frontend development, React, Next.js, WordPress, Laravel, and CodeIgniter
-- **AI application engineering:** LangChain, RAG, vector databases, embeddings, structured outputs, tool use, agent orchestration, Agent SDKs, Google Agent Development Kit (ADK), evaluation setup, and human-in-the-loop controls
+- **AI application engineering:** LangChain, RAG, vector databases, embeddings, structured outputs, tool use, MCP server design and integration, agent orchestration, Agent SDKs, Google Agent Development Kit (ADK), evaluation setup, and human-in-the-loop controls
 - **Model and platform integrations:** OpenAI API, Claude API, OpenRouter, and Gemini model integrations
 - **AI-assisted development:** Claude Code, OpenAI Codex, Cursor, reusable skills, repository-aware development, testing, and human-reviewed delivery
 - **Google Cloud Platform:** Compute Engine, App Engine, Pub/Sub, Google Kubernetes Engine (GKE), Cloud Run, IAM, cloud integration, deployment, and observability
@@ -38,28 +40,28 @@ Through [AIwithAbdul.com](https://aiwithabdul.com), I help professional-services
 
 ### GCC Marketing Enterprise Platform
 
-I architected and developed a production platform containing more than 2,350 pages using AI-assisted development workflows. The platform includes reusable components, custom theme architecture, dynamic pricing calculators, database-backed inquiry workflows, dashboards, automation rules, system integrations, performance optimization, and production deployment.
+I led architecture and hands-on delivery for a large production WordPress platform using AI-assisted development workflows. The public repository separates project-reported context from independently reviewable evidence and explains the architectural and delivery boundaries without exposing proprietary source.
 
 - Live platform: [gcc-marketing.com](https://www.gcc-marketing.com)
 - Engineering overview: [gcc-marketing-enterprise-platform](https://github.com/abdul-iqbal/gcc-marketing-enterprise-platform)
 
 ### AutoLedger AI
 
-An applied-AI finance-operations concept for turning invoices, receipts, emails, and voice inputs into controlled extraction, validation, approval, exception-handling, and ERP-posting workflows.
+A runnable Python vertical slice for invoice validation, duplicate detection, account suggestions, explicit human approval, audited state transitions, and guarded mock ERP posting.
 
 - Project: [autoledger-ai](https://github.com/abdul-iqbal/autoledger-ai)
 
 ### AI Receptionist
 
-An AI-enabled receptionist concept covering appointment booking, lead qualification, customer support, structured handoffs, and controlled escalation to people.
+A runnable TypeScript workflow covering request validation, intent routing, lead qualification, confidence thresholds, sensitive-topic guardrails, and controlled escalation to people.
 
 - Project: [ai-receptionist](https://github.com/abdul-iqbal/ai-receptionist)
 
 ### API and Business-System Showcases
 
-- [Laravel Booking API](https://github.com/abdul-iqbal/laravel-booking-api) — booking and scheduling workflows
-- [Laravel Service Desk API](https://github.com/abdul-iqbal/laravel-service-desk-api) — support-ticket workflows
-- [Laravel Inventory Dashboard](https://github.com/abdul-iqbal/laravel-inventory-dashboard) — inventory and low-stock reporting
+- [Laravel Booking API](https://github.com/abdul-iqbal/laravel-booking-api) — authenticated booking CRUD with overlap protection and feature tests
+- [Laravel Service Desk API](https://github.com/abdul-iqbal/laravel-service-desk-api) — authenticated ticket workflows with enforced state transitions and feature tests
+- [Laravel Inventory Dashboard](https://github.com/abdul-iqbal/laravel-inventory-dashboard) — authenticated inventory APIs with transactional stock adjustments and low-stock reporting
 
 ## Broader Project Experience
 
