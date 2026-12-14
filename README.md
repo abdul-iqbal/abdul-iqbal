@@ -2,9 +2,9 @@
 
 ## Forward Deployed Engineer | Applied AI Engineer | AI Solutions Engineer | Founder, AI with Abdul
 
-Founder of [AI with Abdul](https://aiwithabdul.com) and a former Full Stack Software Engineer.
-
 I turn ambiguous operational problems into secure, production-oriented AI and software systems. I work directly with business leaders, product teams, engineers, and operational stakeholders from discovery and workflow analysis through architecture, hands-on development, integration, deployment, adoption, and production support.
+
+Founder of [AI with Abdul](https://aiwithabdul.com) and a former Full Stack Software Engineer.
 
 Earlier in my career, I worked as a Full Stack Software Engineer. That foundation now supports my work as a Forward Deployed Engineer, Applied AI Engineer, and AI Solutions Engineer—connecting business requirements, AI capabilities, cloud infrastructure, integrations, and production software.
 
