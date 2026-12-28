@@ -97,4 +97,5 @@ Client source code and sensitive architecture remain private. I can discuss rele
 - **X:** [@AbdulBuildsAI](https://x.com/AbdulBuildsAI)
 - **YouTube:** [AI with Abdul](https://www.youtube.com/@AbdulBuildsAI)
 - **TikTok:** [@abdulbuildsai](https://www.tiktok.com/@abdulbuildsai)
+- **Pinterest:** [@abdulbuildsai](https://www.pinterest.com/abdulbuildsai/)
 - **GitHub:** [@abdul-iqbal](https://github.com/abdul-iqbal)
